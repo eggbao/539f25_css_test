@@ -1,17 +1,23 @@
-* {
+
+body {
+    border: solid 3px cornflowerblue;
+    background-color: #ffe6f4;
     font-family: Rubik, sans-serif;
 }
 
 h1 {
     font-size:xx-large;
     font-weight: bolder;
-    color:olivedrab;
-    background-color: bisque;
+    color:palegreen;
+    background-color: black;
 }
 
 h2 {
     font-size: x-large;
     font-weight: bold;
+    background-color: mintcream;
+    color:darkcyan;
+    border: dotted 3px blueviolet;
 }
 
 h3 {
@@ -20,5 +26,6 @@ h3 {
 }
 
 ul {
-    background-color: honeydew;
+    background-color: white;
+    list-style-position: inside;
 }
