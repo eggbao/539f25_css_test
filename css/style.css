@@ -1,0 +1,24 @@
+* {
+    font-family: Rubik, sans-serif;
+}
+
+h1 {
+    font-size:xx-large;
+    font-weight: bolder;
+    color:olivedrab;
+    background-color: bisque;
+}
+
+h2 {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+h3 {
+    font-size: large;
+    font-weight:600;
+}
+
+ul {
+    background-color: honeydew;
+}

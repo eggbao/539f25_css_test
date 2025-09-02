@@ -1,2 +1,2 @@
-# 539f25_css_test
-css activity from week 2
+# Intro to CSS Activity
+Week 2 or 3 in-class exercises for intro to CSS
